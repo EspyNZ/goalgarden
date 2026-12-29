@@ -6,6 +6,7 @@ Play with it at https://espynz.github.io/goalgarden/
 
 - Goals can be daily, on certain days, a number of times a week or month, or every few days.
 - "Just count it" trackers log things like treats without affecting wins or streaks.
+- Going past a target earns a golden bloom, and beating your record is a personal best. Both can be turned off for each goal.
 - Progress shows a sunflower of wins, a year calendar, weekly trends, streaks and milestones.
 
 ## Where data lives
